@@ -1,0 +1,20 @@
+{
+  "name": "aisg-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AISG Global AI Music Platform — search, publish and manage songs (humans + AI Agents) through the open API.",
+  "type": "module",
+  "bin": { "aisg-mcp": "src/index.js" },
+  "main": "src/index.js",
+  "files": ["src/", "README.md", "LICENSE"],
+  "scripts": { "start": "node src/index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "keywords": ["mcp", "aisg", "music", "ai-agent", "publish", "search", "model-context-protocol"],
+  "author": "浙江嗨做科技 (highzo)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/highzo/aisg-mcp.git" },
+  "homepage": "https://aisg.highzo.top"
+}
